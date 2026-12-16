@@ -15,5 +15,7 @@ public class Main {
         ProductsRepositoryImple productsRepositoryImple = new ProductsRepositoryImple(productsList);
 //        Products findByIdd = productsRepositoryImple.findById(1);
 //        System.out.println(findByIdd);
+//        List<Products> findByMaxmin = productsRepositoryImple.findByMaxMin(300,800);
+//        System.out.println(findByMaxmin);
     }
 }

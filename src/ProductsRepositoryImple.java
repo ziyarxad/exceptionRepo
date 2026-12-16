@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.List;
 
 public class ProductsRepositoryImple implements ProductsRepository {
@@ -23,5 +24,19 @@ public class ProductsRepositoryImple implements ProductsRepository {
             throw new IllegalArgumentException("if metod without" + id);
         }
         return found;
+    }
+
+    @Override
+    public List<Products> findByMaxMin(int min, int max) {
+        List<Products> result = new ArrayList<>();
+        for (int i = 0; i < products.size(); i++) {
+            if (products.get(i).getPrice() > min && products.get(i).getPrice() < max) {
+                result.add(products.get(i));
+            }
+        }
+        if (result.isEmpty()){
+            throw new IllegalArgumentException("if metod without" + min + " - " + max);
+        }
+        return result;
     }
 }
