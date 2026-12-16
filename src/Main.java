@@ -3,10 +3,10 @@ import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
-        Products products = new Products(1, "Iphone", 2000, true);
-        Products products1 = new Products(2, "Samsung", 1800, false);
-        Products products2 = new Products(3, "AirPods", 900, false);
-        Products products3 = new Products(4, "Mouse", 400, true);
+        Products products = new Products(1, "Iphone", -2000, true);
+        Products products1 = new Products(2, "Samsung", -2000, false);
+        Products products2 = new Products(3, "AirPods", -2000, false);
+        Products products3 = new Products(4, "Mouse", -2000, true);
         List<Products> productsList = new ArrayList<>();
         productsList.add(products);
         productsList.add(products1);
@@ -15,7 +15,9 @@ public class Main {
         ProductsRepositoryImple productsRepositoryImple = new ProductsRepositoryImple(productsList);
 //        Products findByIdd = productsRepositoryImple.findById(1);
 //        System.out.println(findByIdd);
-//        List<Products> findByMaxmin = productsRepositoryImple.findByMaxMin(300,800);
+//        List<Products> findByMaxmin = productsRepositoryImple.findByMaxMin(400,800);
 //        System.out.println(findByMaxmin);
+        Products findMax = productsRepositoryImple.findMaxProducts();
+        System.out.println(findMax);
     }
 }

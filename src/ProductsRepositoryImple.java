@@ -34,9 +34,25 @@ public class ProductsRepositoryImple implements ProductsRepository {
                 result.add(products.get(i));
             }
         }
-        if (result.isEmpty()){
+        if (result.isEmpty()) {
             throw new IllegalArgumentException("if metod without" + min + " - " + max);
         }
         return result;
+    }
+
+    @Override
+    public Products findMaxProducts() {
+        Products maxProduct = null;
+        int max = 0;
+        for (int i = 0; i < products.size(); i++) {
+            if (products.get(i).getPrice() > max) {
+                max = products.get(i).getPrice();
+                maxProduct = products.get(i);
+            }
+        }
+        if (maxProduct == null) {
+            throw new IllegalArgumentException(" if metod without " + maxProduct);
+        }
+        return maxProduct;
     }
 }
