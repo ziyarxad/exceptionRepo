@@ -6,4 +6,5 @@ public interface ProductsRepository {
     Products findMaxProducts();
     Products findMinProducts();
     int totalMinMax();
+    List<Products> findNameFirstlastA();
 }

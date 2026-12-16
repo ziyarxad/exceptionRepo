@@ -91,4 +91,18 @@ public class ProductsRepositoryImple implements ProductsRepository {
         }
         return total;
     }
+
+    @Override
+    public List<Products> findNameFirstlastA() {
+        List<Products> result = new ArrayList<>();
+        for (int i = 0; i < products.size(); i++) {
+            if (products.get(i).getName().startsWith("a") && products.get(i).getName().endsWith("a")) {
+                result.add(products.get(i));
+            }
+        }
+        if (result.isEmpty()) {
+            throw new IllegalArgumentException(" if metod without " + result);
+        }
+        return result;
+    }
 }
