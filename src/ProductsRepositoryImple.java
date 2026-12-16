@@ -55,4 +55,20 @@ public class ProductsRepositoryImple implements ProductsRepository {
         }
         return maxProduct;
     }
+
+    @Override
+    public Products findMinProducts() {
+        Products minProduct = products.get(0);
+        int min = products.get(0).getPrice();
+        for (int i = 0; i <products.size() ; i++) {
+            if (products.get(i).getPrice() < min){
+                min = products.get(i).getPrice();
+                minProduct = products.get(i);
+            }
+        }
+        if (minProduct == null) {
+            throw new IllegalArgumentException(" if metod without " + minProduct);
+        }
+        return minProduct;
+    }
 }
