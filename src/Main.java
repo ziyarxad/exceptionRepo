@@ -3,8 +3,8 @@ import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
-        Products products = new Products(1, "Iphone", 2000, true);
-        Products products1 = new Products(2, "Samsung", 2000, false);
+        Products products = new Products(1, "Iphone", 1000, true);
+        Products products1 = new Products(2, "Samsung", 4000, false);
         Products products2 = new Products(3, "AirPods", 2000, false);
         Products products3 = new Products(4, "Mouse", 800, true);
         List<Products> productsList = new ArrayList<>();
@@ -21,5 +21,7 @@ public class Main {
 //        System.out.println(findMax);
 //        Products findMin = productsRepositoryImple.findMinProducts();
 //        System.out.println(findMin);
+        int findTotalProductMaxMin = productsRepositoryImple.totalMinMax();
+        System.out.println(findTotalProductMaxMin);
     }
 }

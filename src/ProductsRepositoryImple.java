@@ -60,8 +60,8 @@ public class ProductsRepositoryImple implements ProductsRepository {
     public Products findMinProducts() {
         Products minProduct = products.get(0);
         int min = products.get(0).getPrice();
-        for (int i = 0; i <products.size() ; i++) {
-            if (products.get(i).getPrice() < min){
+        for (int i = 0; i < products.size(); i++) {
+            if (products.get(i).getPrice() < min) {
                 min = products.get(i).getPrice();
                 minProduct = products.get(i);
             }
@@ -70,5 +70,25 @@ public class ProductsRepositoryImple implements ProductsRepository {
             throw new IllegalArgumentException(" if metod without " + minProduct);
         }
         return minProduct;
+    }
+
+    @Override
+    public int totalMinMax() {
+        int total = 0;
+        int min = products.get(0).getPrice();
+        int max = 0;
+        for (int i = 0; i < products.size(); i++) {
+            if (products.get(i).getPrice() < min) {
+                min = products.get(i).getPrice();
+            }
+            if (products.get(i).getPrice() > max) {
+                max = products.get(i).getPrice();
+            }
+            total = total + products.get(i).getPrice();
+        }
+        if (total == 0) {
+            throw new IllegalArgumentException("if metod without " + total);
+        }
+        return total;
     }
 }
