@@ -25,5 +25,22 @@ public class Main {
 //        System.out.println(findTotalProductMaxMin);
 //        List<Products> findProductlastfirstA = productsRepositoryImple.findNameFirstlastA();
 //        System.out.println(findProductlastfirstA);
+        Accounts accounts = new Accounts(1, "Dimasss", 3000, true);
+        Accounts accounts1 = new Accounts(2, "Mixa1", 90100, false);
+        Accounts accounts2 = new Accounts(3, "Sash", 111000, false);
+        Accounts accounts3 = new Accounts(4, "Anton", 1, true);
+        List<Accounts> accountsList = new ArrayList<>();
+        accountsList.add(accounts);
+        accountsList.add(accounts1);
+        accountsList.add(accounts2);
+        accountsList.add(accounts3);
+        AccountsRepositoryImple accountsRepositoryImple = new AccountsRepositoryImple(accountsList);
+//        Accounts findMaxBalanceIfHaveThreeOne = accountsRepositoryImple.findMaxHaveThreeOne();
+//        System.out.println(findMaxBalanceIfHaveThreeOne);
+//        List<Accounts> findminmaxifmostfive = accountsRepositoryImple.finMinMaxBalanceIFmost5000Without(3000, 100000);
+//        System.out.println(findminmaxifmostfive);
+//        List<Accounts> findAcccounts = accountsRepositoryImple.findAccount(1);
+//        System.out.println(findAcccounts);
+
     }
 }
