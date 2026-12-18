@@ -55,6 +55,21 @@ public class AccountsRepositoryImple implements AccountsRepository {
         }
         return result;
     }
+//    Создать метод который будет находить все аккаунты по заблокированному статусу есть общий баланс таких аккаунтов будет превышать 1 000 000 выкидывать исключения в этом случае возвращать эти аккаунты
+
+    @Override
+    public int findTotalBlocked() {
+        int total = 0;
+        for (int i = 0; i < accounts.size(); i++) {
+            if (accounts.get(i).getBu() == true) {
+                total = total + accounts.get(i).getBalance();
+            }
+            if (total > 1000000) {
+                throw new IllegalArgumentException("if metod without " + total);
+            }
+        }
+        return total;
+    }
 
     // Создать метод который будет находить все аккаунты которые заканчивается на определённое
     // число переданное через аргумент если количество таких аккаунтов будет четным 
