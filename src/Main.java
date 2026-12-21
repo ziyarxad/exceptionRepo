@@ -43,5 +43,25 @@ public class Main {
 //        System.out.println(findAcccounts);
 //        int findtotalblocked = accountsRepositoryImple.findTotalBlocked();
 //        System.out.println(findtotalblocked);
+        Employee employee = new Employee(1, "Dilm1urod", 2223, true, Deporment.IT);
+        Employee employee1 = new Employee(2, "Mixabil", 1220, false, Deporment.IT);
+        Employee employee2 = new Employee(3, "Sas1bha", 3330, true, Deporment.Finace);
+        Employee employee3 = new Employee(4, "Dimitriy", -4880, false, Deporment.HR);
+        List<Employee> employeeList = new ArrayList<>();
+        employeeList.add(employee);
+        employeeList.add(employee1);
+        employeeList.add(employee2);
+        employeeList.add(employee3);
+        EmployeeRepositoryImple employeeRepositoryImple = new EmployeeRepositoryImple(employeeList);
+//        List<Employee> findfirstHomeWork = employeeRepositoryImple.findEmployeeeLastArgumentSalaryTurn("d");
+//        System.out.println(findfirstHomeWork);
+//        List<Employee> findSecondHomeWork = employeeRepositoryImple.findEmployeeSalaryX2();
+//        System.out.println(findSecondHomeWork);
+//        List<Employee> findThirdHomeWork = employeeRepositoryImple.findEmployeeBalanceNegativeAndLastZero(Deporment.IT);
+//        System.out.println(findThirdHomeWork);
+//        List<Employee> findQuartersHomeWork = employeeRepositoryImple.findEmployeeNameTurnNameHaveBandA();
+//        System.out.println(findQuartersHomeWork);
+//        int findFifthHomeWork = employeeRepositoryImple.findEmployeeCenterCountNumbers();
+//        System.out.println(findFifthHomeWork);
     }
 }
