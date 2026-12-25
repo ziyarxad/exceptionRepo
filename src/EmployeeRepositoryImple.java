@@ -102,9 +102,9 @@ public class EmployeeRepositoryImple implements EmployeeRepository {
         for (int i = 0; i < employees.size(); i++) {
             String center = employees.get(i).getName().substring(employees.get(i).getName().length() / 2,
                     employees.get(i).getName().length() / 2 + 1);
-                if (Character.isDigit(center.charAt(0))) {
-                    count++;
-                }
+            if (Character.isDigit(center.charAt(0))) {
+                count++;
+            }
         }
         return count;
     }
